@@ -31,11 +31,11 @@ An interactive Power BI report that tracks student scores and behaviour across s
 
 ### <img src="icons/logo_2_performance.png" width="28" align="center" alt=""> Performance Details
 
-![Performance Details](screenshots/studentperformance.png)
+![Performance Details](screenshots/student_performance.png)
 
 ### <img src="icons/logo_3_profile.png" width="28" align="center" alt=""> Student Profile
 
-![Student Profile](screenshots/studentprofile.png)
+![Student Profile](screenshots/student_profile.png)
 
 ### <img src="icons/logo_4_tooltips.png" width="28" align="center" alt=""> Tooltip
 
