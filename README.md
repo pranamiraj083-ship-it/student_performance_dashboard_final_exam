@@ -35,7 +35,7 @@ An interactive Power BI report that tracks student scores and behaviour across s
 
 ### <img src="icons/logo_3_profile.png" width="28" align="center" alt=""> Student Profile
 
-![Student Profile](images/student-profile.png)
+![Student Profile](screenshots/studentprofile.png)
 
 ### <img src="icons/logo_4_tooltips.png" width="28" align="center" alt=""> Tooltip
 
