@@ -42,6 +42,30 @@ An interactive Power BI report that tracks student scores and behaviour across s
 ![Tooltip](screenshots/tooltips.png)
 
 ![tooltip_on_table.png](screenshots/tooltip_on_table.png)
+### Tooltip Page: Student Behaviour Summary
+
+![Tooltip on the Performance Details table](screenshots/tooltip_on_table.png)
+**What the tooltip shows (example: student S0003)**
+
+| Visual | Purpose | Value in the example |
+|---|---|---|
+| Behavior count by type (column chart) | Shows how many times each behaviour was recorded | Disruptive 2, Late 2, Absent without notice 1, Participative 1 |
+| Behavior Count (card) | Total behaviour records for the student | 6 |
+| Average score (card) | Student's average exam score | 93.00 |
+
+**How it works**
+
+1. A separate report page is created for the tooltip and its page size is set to **Tooltip**.
+2. In **Page information**, **Allow use as tooltip** is turned on.
+3. The behaviour chart and the two cards (behaviour count and average score) are placed on that page.
+4. On the table visual, under **Format > General > Tooltips**, the type is set to **Report page** and the tooltip page is selected.
+5. Power BI passes the hovered row's context (the `StudentID`) to the tooltip page, so every visual recalculates for that one student.
+
+**Why it is useful**
+
+- Teachers can see a student's behaviour pattern next to the marks in one hover.
+- It keeps the main table clean, because the extra detail appears only when needed.
+- The behaviour counts match the total (2 + 2 + 1 + 1 = 6), so the chart and the card agree.
 
 ## 🎯 Objective
 
