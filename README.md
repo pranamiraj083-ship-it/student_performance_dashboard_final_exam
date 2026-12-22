@@ -27,7 +27,7 @@ An interactive Power BI report that tracks student scores and behaviour across s
 
 ### <img src="icons/logo_1_dashboard.png" width="28" align="center" alt=""> Student Dashboard
 
-![Student Dashboard](images/student-dashboard.png)
+![Student Dashboard](screenshots/Screenshot2026-12-22125559.png)
 
 ### <img src="icons/logo_2_performance.png" width="28" align="center" alt=""> Performance Details
 
