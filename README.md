@@ -186,3 +186,10 @@ A compact view of behaviour count by type and average score.
 - Attendance data is not yet shown in the report. In the raw file, 90.0% of records are marked Present.
 - The raw files contain repeated rows (10,100 in Attendance and 96 in Scores). These need checking to confirm whether they are true duplicates.
 - Possible additions: an attendance page, pass/fail rates, and a list of students who need support.
+
+👤 Author
+
+Raj Kumar Pranami
+
+GitHub: pranamiraj083-ship-it
+Project repository: student_performance_dashboard_final_exam
