@@ -41,7 +41,6 @@ An interactive Power BI report that tracks student scores and behaviour across s
 
 ![Tooltip](screenshots/tooltips.png)
 
-![tooltip_on_table.png](screenshots/tooltip_on_table.png)
 ### Tooltip Page: Student Behaviour Summary
 
 ![Tooltip on the Performance Details table](screenshots/tooltip_on_table.png)
