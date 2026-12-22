@@ -70,6 +70,83 @@ Give teachers and school staff one place to answer:
 6. **Interactivity.** Slicers, page navigation buttons, bookmarks, a drill-through page and a tooltip page let users explore.
 7. **Design.** A custom navy and gold canvas background with lavender KPI icons.
 
+🧮 DAX measures
+
+Method: each measure aggregates a column (AVERAGE, SUM, COUNTROWS, DISTINCTCOUNT), changes the filter with CALCULATE, or builds on other measures. All of them respond to slicer selections.
+
+% Score
+
+Marks obtained as a share of maximum marks; DIVIDE avoids divide-by-zero errors.
+
+dax
+% Score =
+DIVIDE(
+    SUM('Scores - Scores csv'[Score]),
+    SUM('Scores - Scores csv'[MaxScore]),
+    0
+)
+Average Score per Subject
+
+Average score, used in the KPI card.
+
+dax
+Average Score per Subject =
+AVERAGE('Scores - Scores csv'[Score])
+Behavior Count per Type
+
+Counts behaviour records.
+
+dax
+Behavior Count per Type =
+COUNTROWS('Behavior - Behavior csv')
+Performance Category
+
+Labels performance High (80% and above), Medium (40% to below 80%) or Low.
+
+dax
+Performance Category =
+SWITCH(
+    TRUE(),
+    [% Score] >= 0.80, "High",
+    [% Score] >= 0.40, "Medium",
+    "Low"
+)
+total students
+
+Counts unique students.
+
+dax
+total students =
+DISTINCTCOUNT('Students - Students csv'[StudentID])
+total absent
+
+Counts absent attendance records.
+
+dax
+total absent =
+CALCULATE(COUNTROWS('Attendance'),Attendance[Status]="absent")
+total male
+
+Counts students filtered to male.
+
+dax
+total male =
+CALCULATE(DISTINCTCOUNT('Students - Students csv'[StudentID]),'Students - Students csv'[Gender]="male")
+total female
+
+Total students minus male students.
+
+dax
+total female =
+[total students]-[total male]
+avrage score
+
+Average score, used in charts.
+
+dax
+avrage score =
+AVERAGE('Scores - Scores csv'[Score])
+
 ## 📑 Report pages
 
 ### 1. Student Dashboard
