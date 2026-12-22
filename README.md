@@ -41,7 +41,7 @@ An interactive Power BI report that tracks student scores and behaviour across s
 
 ![Tooltip](screenshots/tooltips.png)
 
-[tooltip_on_table.png](screenshots/tooltip_on_table.png)
+![tooltip_on_table.png](screenshots/tooltip_on_table.png)
 
 ## 🎯 Objective
 
