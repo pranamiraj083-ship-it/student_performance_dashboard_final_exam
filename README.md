@@ -103,6 +103,21 @@ Performance Category
 
 Labels performance High (80% and above), Medium (40% to below 80%) or Low.
 
+### Average Attendance %
+
+Average Attendance % shows the overall attendance level of students. It is calculated as the total number of days present divided by the total number of working days, across all selected students.
+
+**DAX measure**
+
+```DAX
+Average Attendance % =
+DIVIDE ( SUM ( Attendance[DaysPresent] ), SUM ( Attendance[TotalWorkingDays] ), 0 )
+```
+
+**Result:** [90.05]% across all students.
+
+This KPI responds to the slicers on the dashboard, so it can be viewed by class, section or individual student, and it helps identify students with low attendance.
+
 dax
 Performance Category =
 SWITCH(
