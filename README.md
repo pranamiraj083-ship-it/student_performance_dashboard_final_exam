@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="icons/logo_0_main.png" width="110" alt="Logo">
-
 # Student Performance Dashboard
 
 An interactive Power BI report that tracks student scores and behaviour across subjects, classes, sections and terms.
