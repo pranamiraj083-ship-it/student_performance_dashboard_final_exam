@@ -193,4 +193,5 @@ Raj Kumar Pranami
 
 GitHub: [pranamiraj083-ship-it ](https://github.com/pranamiraj083-ship-it)
 
-Project repository: student_performance_dashboard_final_exam
+Project repository: [student_performance_dashboard_final_exam
+](https://github.com/pranamiraj083-ship-it/student_performance_dashboard_final_exam)
